@@ -4977,6 +4977,7 @@ use_preset_vocabulary: false
 肝积	gan ji	0
 疳积上目病	gan ji shang mu bing	0
 疳积证	gan ji zheng	1
+干姜甘草与人参	gan jiang gan cao yu ren shen	0
 干姜均姜	gan jiang jun jiang	0
 干姜皮	gan jiang pi	1
 干姜人参半夏丸	gan jiang ren shen ban xia wan	0
@@ -8504,6 +8505,7 @@ use_preset_vocabulary: false
 痉挛性肠梗阻	jing luan xing chang geng zu	0
 痉挛性睑外翻	jing luan xing jian wai fan	0
 痉挛状态	jing luan zhuang tai	3
+经络府俞	jing luo fu shu	0
 经络府俞阴阳会通	jing luo fu shu yin yang hui tong	0
 经络肌表	jing luo ji biao	0
 经络瘀滞证	jing luo yu zhi zheng	0
@@ -8817,6 +8819,7 @@ use_preset_vocabulary: false
 橘皮竹茹汤	ju pi zhu ru tang	1
 巨球蛋白	ju qiu dan bai	0
 巨阙穴	ju que xue	0
+巨阙俞	ju que shu	0
 巨乳房	ju ru fang	0
 蒟蒻薯	ju ruo shu	2
 蒟蒻薯叶	ju ruo shu ye	0
@@ -10874,6 +10877,7 @@ use_preset_vocabulary: false
 毛茄	mao qie	0
 毛青杠	mao qing gang	0
 毛稔	mao ren	0
+猫人参	mao ren shen	0
 毛稔根	mao ren gen	0
 毛蕊花	mao rui hua	1
 毛山荆子	mao shan jing zi	0
@@ -11285,6 +11289,7 @@ use_preset_vocabulary: false
 磨牙旁多生牙	mo ya pang duo sheng ya	0
 磨牙旁额外牙	mo ya pang e wai ya	0
 磨牙癖	mo ya pi	0
+墨元参	mo yuan shen	0
 膜缘木香	mo yuan mu xiang	0
 膜周边蛋白质	mo zhou bian dan bai zhi	0
 木半夏根	mu ban xia gen	0
@@ -13409,6 +13414,7 @@ use_preset_vocabulary: false
 全小肠移植	quan xiao chang yi zhi	0
 全蝎全虫	quan xie quan chong	0
 圈形卡环	quan xing ka huan	0
+全须生晒参	quan xu sheng shai shen	0
 全血激活凝血时间	quan xue ji huo ning xue shi jian	0
 全颜面骨骨折	quan yan mian gu gu zhe	0
 全叶马兰	quan ye ma lan	0
@@ -15207,6 +15213,7 @@ use_preset_vocabulary: false
 圣罗勒	sheng luo le	0
 升麻葛根汤	sheng ma ge gen tang	0
 生麻黄	sheng ma huang	0
+生脉麦味与人参	sheng mai mai wei yu ren shen	0
 生脉散	sheng mai san	0
 生麦芽	sheng mai ya	4
 生毛体	sheng mao ti	0
@@ -15672,6 +15679,7 @@ use_preset_vocabulary: false
 石枣子	shi zao zi	0
 视瞻昏渺病	shi zhan hun miao bing	0
 实胀	shi zhang	0
+实者枳壳易人参	shi zhe zhi qiao yi ren shen	0
 石针	shi zhen	0
 湿疹样癌	shi zhen yang ai	1
 实证效度	shi zheng xiao du	0
@@ -17900,6 +17908,7 @@ use_preset_vocabulary: false
 位听神经	wei ting shen jing	1
 胃外瘘	wei wai lou	0
 卫外失固风邪中络证	wei wai shi gu feng xie zhong luo zheng	0
+胃脘下俞	wei wan xia shu	0
 微细胞遗传学	wei xi bao yi chuan xue	0
 胃喜润恶燥	wei xi run e zao	1
 微纤维蛋白	wei xian wei dan bai	0
@@ -18461,6 +18470,7 @@ use_preset_vocabulary: false
 下颌中切牙切缘点	xia he zhong qie ya qie yuan dian	0
 夏季热病	xia ji re bing	1
 夏季瘙痒	xia ji sao yang	0
+下极俞	xia ji shu	0
 下睑袋	xia jian dai	0
 下睑袋修复术	xia jian dai xiu fu shu	0
 下睑紧缩术	xia jian jin suo shu	0
@@ -22905,6 +22915,7 @@ use_preset_vocabulary: false
 肿瘤浸润淋巴细胞	zhong liu jin run lin ba xi bao	5
 肿瘤特异性抗原	zhong liu te yi xing kang yuan	0
 肿瘤特异性移植抗原	zhong liu te yi xing yi zhi kang yuan	0
+中膂俞	zhong lv shu	0
 中膂俞穴	zhong lv shu xue	0
 肿满	zhong man	0
 中满分消汤	zhong man fen xiao tang	0
@@ -26605,7 +26616,7 @@ use_preset_vocabulary: false
 诊疗台	zhen liao tai	0
 真丝胶带	zhen si jiao dai	0
 镇痛泵	zhen tong beng	41
-针灸针	zhen jiu zhen	0
+针灸针	zhen jiu zhen	8
 珍珠面标准柄	zhen zhu mian biao zhun bing	0
 珍珠面复合股骨柄	zhen zhu mian fu he gu gu bing	0
 珍珠面金属杯	zhen zhu mian jin shu bei	0
@@ -87371,7 +87382,6 @@ use_preset_vocabulary: false
 甘加二氏脾	gan jia er shi pi	0
 肝加欣片薄膜衣	gan jia xin pian bo mo yi	0
 肝甲状腺综合征	gan jia zhuang xian zong he zheng	0
-干姜甘草与人参	gan jiang gan cao yu ren shen	0
 干姜炭	gan jiang tan	0
 干胶法	gan jiao fa	0
 肝胶体显像	gan jiao ti xian xiang	0
@@ -88212,7 +88222,7 @@ use_preset_vocabulary: false
 格林艾特	ge lin ai te	0
 格林巴二氏综合征	ge lin ba er shi zong he zheng	0
 格林巴利二氏综合征	ge lin ba li er shi zong he zheng	0
-格林巴利综合征	ge lin ba li zong he zheng	11
+格林巴利综合征	ge lin ba li zong he zheng	17
 戈林果尔茨二氏综合征	ge lin guo er ci er shi zong he zheng	0
 戈林果二氏综合征	ge lin guo er shi zong he zheng	0
 格林纳达血红蛋白	ge lin na da xue hong dan bai	0
@@ -95534,7 +95544,6 @@ use_preset_vocabulary: false
 痉挛性胃炎	jing luan xing wei yan	0
 痉挛性斜颈	jing luan xing xie jing	1
 痉挛性斜视	jing luan xing xie shi	0
-经络府俞	jing luo fu shu	0
 经络论篇第五十七	jing luo lun pian di wu shi qi	0
 经络穴位测评疗法	jing luo xue wei ce ping liao fa	0
 经络氧疗法	jing luo yang liao fa	0
@@ -96229,7 +96238,6 @@ use_preset_vocabulary: false
 巨球蛋白血症	ju qiu dan bai xue zheng	0
 巨球蛋白血症性紫癜	ju qiu dan bai xue zheng xing zi dian	0
 巨球蛋白胰蛋白酶	ju qiu dan bai yi dan bai mei	0
-巨阙俞	ju que shu	0
 巨仁风湿定胶囊	ju ren feng shi ding jiao nang	0
 巨仁三宝胶囊	ju ren san bao jiao nang	0
 巨人症垂体性	ju ren zheng chui ti xing	0
@@ -100853,7 +100861,6 @@ use_preset_vocabulary: false
 牦牛骨髓壮骨	mao niu gu sui zhuang gu	0
 毛皮脂腺毛囊	mao pi zhi xian mao nang	0
 毛鞘棘皮瘤	mao qiao ji pi liu	0
-猫人参	mao ren shen	0
 毛蕊花糖苷麦角甾苷	mao rui hua tang gan mai jiao zai gan	0
 毛色异常	mao se yi chang	0
 毛透明蛋白	mao tou ming dan bai	0
@@ -105168,7 +105175,6 @@ use_preset_vocabulary: false
 全威正佳	quan wei zheng jia	0
 全膝关节置换术	quan xi guan jie zhi huan shu	3
 全心衰竭	quan xin shuai jie	1
-全须生晒参	quan xu sheng shai shen	0
 全血半乳糖测定	quan xue ban ru tang ce ding	0
 全血丙酮酸测定	quan xue bing tong suan ce ding	0
 全血黏度	quan xue nian du	0
@@ -107399,7 +107405,6 @@ use_preset_vocabulary: false
 生理因素	sheng li yin su	71
 圣露西亚岛	sheng lu xi ya dao	0
 生马钱子	sheng ma qian zi	0
-生脉麦味与人参	sheng mai mai wei yu ren shen	0
 生脉片糖衣	sheng mai pian tang yi	0
 生脉饮党参方低糖	sheng mai yin dang shen fang di tang	0
 生脉饮党参方无糖型	sheng mai yin dang shen fang wu tang xing	0
@@ -108037,7 +108042,6 @@ use_preset_vocabulary: false
 食欲增进	shi yu zeng jin	2
 失语症检查	shi yu zheng jian cha	0
 食源性致病菌	shi yuan xing zhi bing jun	2
-实者枳壳易人参	shi zhe zhi qiao yi ren shen	0
 湿疹样水痘	shi zhen yang shui dou	0
 湿疹疹样紫癜	shi zhen zhen yang zi dian	0
 食指背侧岛状皮瓣术	shi zhi bei ce dao zhuang pi ban shu	0
@@ -110788,7 +110792,6 @@ use_preset_vocabulary: false
 胃痛宁片糖衣	wei tong ning pian tang yi	0
 微丸胶囊	wei wan jiao nang	0
 胃脘舒片薄膜衣	wei wan shu pian bo mo yi	0
-胃脘下俞	wei wan xia shu	0
 胃网状细胞肉瘤	wei wang zhuang xi bao rou liu	0
 未闻及湿啰音	wei wen ji shi luo yin	0
 伪稳态	wei wen tai	0
@@ -111314,7 +111317,6 @@ use_preset_vocabulary: false
 夏季传染病	xia ji chuan ran bing	0
 夏季唇炎	xia ji chun yan	0
 夏季瘙痒病	xia ji sao yang bing	0
-下极俞	xia ji shu	0
 夏季水疱	xia ji shui pao	0
 夏季型银屑病	xia ji xing yin xie bing	0
 夏季痒疹	xia ji yang zhen	0
@@ -118534,7 +118536,6 @@ use_preset_vocabulary: false
 肿瘤疫苗学	zhong liu yi miao xue	0
 肿瘤诱发物	zhong liu you fa wu	0
 中颅窝脑膜瘤	zhong lu wo nao mo liu	0
-中膂俞	zhong lv shu	0
 中膂禹穴	zhong lv yu xue	0
 中满分消	zhong man fen xiao	0
 终末细支气管	zhong mo xi zhi qi guan	0
@@ -122374,7 +122375,6 @@ use_preset_vocabulary: false
 莫士英	mo shi ying	0
 莫文泉	mo wen quan	0
 末药	mo yao	7
-墨元参	mo yuan shen	0
 莫致道	mo zhi dao	0
 莫仲仁	mo zhong ren	0
 目暗不明	mu an bu ming	2

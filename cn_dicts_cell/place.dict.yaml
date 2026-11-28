@@ -843,11 +843,11 @@ sort: by_weight
 龙华路	long hua lu	1
 雨山路	yu shan lu	16
 欣澳	xin ao	1
-西营盘	xi ying pan	0
+西营盘	xi ying pan	12
 炮台山	pao tai shan	6
 北角	bei jiao	32
 西湾河	xi wan he	0
-筲箕湾	shao ji wan	1
+筲箕湾	shao ji wan	7
 杏花邨	xing hua cun	0
 柴湾	chai wan	0
 利东	li dong	0
@@ -865,12 +865,12 @@ sort: by_weight
 荔景	li jing	5
 荔枝角	li zhi jiao	2
 长沙湾	chang sha wan	0
-将军澳	jiang jun ao	1
+将军澳	jiang jun ao	26
 油塘	you tang	2
 宝琳	bao lin	1
 旺角东	wang jiao dong	0
 大围	da wei	0
-博览馆	bo lan guan	0
+博览馆	bo lan guan	5
 乐富	le fu	0
 牛头角	niu tou jiao	0
 观塘	guan tang	8
@@ -1804,6 +1804,38 @@ sort: by_weight
 统万城	tong wan cheng	20
 锦里	jin li	183
 易水湖	yi shui hu	2
+# 2026-11-25 新增：MNBVC 知乎语料地名/机构名（29 词）
+柏林洪堡	bo lin hong bao	0
+凯斯西储	kai si xi chu	0
+荣昌校区	rong chang xiao qu	0
+珠峰南坡	zhu feng nan po	0
+珠峰峰顶	zhu feng feng ding	0
+江村大墓	jiang cun da mu	0
+昆布冰川	kun bu bing chuan	0
+郭店楚墓	guo dian chu mu	0
+波托西	bo tuo xi	0
+帕加马	pa jia ma	0
+加那利	jia na li	0
+昔兰尼加	xi lan ni jia	0
+伊苏斯	yi su si	0
+西什库	xi shi ku	0
+天井关	tian jing guan	0
+汉普敦	han pu dun	0
+羊头峪	yang tou yu	0
+虎溪	hu xi	0
+索科维亚	suo ke wei ya	0
+鲁塞尼亚	lu sai ni ya	0
+巴托尼亚	ba tuo ni ya	0
+马西亚夫	ma xi ya fu	0
+赛博特恩	sai bo te en	0
+阿伦黛尔	a lun dai er	0
+努曼诺尔	nu man nuo er	0
+洛斯里克	luo si li ke	0
+马卡斯城	ma ka si cheng	0
+迷雾山脉	mi wu shan mai	0
+宾州州立	bin zhou zhou li	0
+# 2026-11-28 新增：知乎热榜缺词机构名（1 词）
+熙仁医院	xi ren yi yuan	0
 伊纳里	yi na li	35
 桃江县	tao jiang xian	17
 分洪区	fen hong qu	34

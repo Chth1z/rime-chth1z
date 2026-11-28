@@ -3255,6 +3255,10 @@ use_preset_vocabulary: true
 于涛	yu tao	4
 于学林	yu xue lin	0
 约翰索蒙斯	yue han suo meng si	0
+约什	yue shi	103
+约什鲍威尔	yue shi bao wei er	0
+约什布恩	yue shi bu en	0
+约什卡尔迪伦	yue shi ka er di lun	0
 云南奔牛	yun nan ben niu	0
 云南奔牛队	yun nan ben niu dui	0
 云南红河队	yun nan hong he dui	1
@@ -4046,7 +4050,7 @@ use_preset_vocabulary: true
 断手述要	duan shou shu yao	0
 对刺剑	dui ci jian	0
 对练套路	dui lian tao lu	7
-峨眉刺	e mei ci	4
+峨眉刺	e mei ci	11
 峨眉剑	e mei jian	0
 二十四路谭腿	er shi si lu tan tui	0
 反手剑	fan shou jian	1
@@ -4937,10 +4941,7 @@ use_preset_vocabulary: true
 约翰斯托克顿	yue han si tuo ke dun	3
 约翰托马斯	yue han tuo ma si	0
 约翰逊三世	yue han xun san shi	0
-约什鲍威尔	yue shi bao wei er	0
-约什布恩	yue shi bu en	0
 约什霍华德	yue shi huo hua de	12
-约什卡尔迪伦	yue shi ka er di lun	0
 约什史密斯	yue shi shi mi si	12
 月最佳	yue zui jia	0
 泽亚克雷布拉卡	ze ya ke lei bu la ka	0
@@ -5265,7 +5266,6 @@ use_preset_vocabulary: true
 约迪米克斯	yue di mi ke si	0
 约翰汉森	yue han han sen	0
 约翰沃尔	yue han wo er	28
-约什	yue shi	103
 约什理查德森	yue shi li cha de sen	5
 扎克拉文	zha ke la wen	3
 詹皇	zhan huang	199

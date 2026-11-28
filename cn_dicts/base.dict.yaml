@@ -54800,7 +54800,7 @@ sort: by_weight
 刀仔	dao zai	2
 倒栽葱	dao zai cong	16
 倒在地上	dao zai di shang	442
-道在屎溺	dao zai shi niao	13
+道在屎溺	dao zai shi niao	80
 道藏	dao zang	46
 倒灶	dao zao	8
 盗贼	dao zei	1229
@@ -191712,7 +191712,7 @@ sort: by_weight
 年底完工	nian di wan gong	4
 年底以前	nian di yi qian	5
 年度	nian du	5390
-黏度	nian du	139
+黏度	nian du	608
 捻度	nian du	1
 年度报表	nian du bao biao	10
 年度报告	nian du bao gao	247
@@ -191920,9 +191920,9 @@ sort: by_weight
 年末	nian mo	2365
 黏膜	nian mo	1429
 碾磨	nian mo	48
-黏膜层	nian mo ceng	10
+黏膜层	nian mo ceng	38
 黏膜免疫	nian mo mian yi	16
-黏膜下层	nian mo xia ceng	20
+黏膜下层	nian mo xia ceng	21
 年内	nian nei	3538
 念你	nian ni	50
 黏腻	nian ni	284
@@ -192088,7 +192088,7 @@ sort: by_weight
 年薪	nian xin	5286
 年薪百万	nian xin bai wan	1051
 年薪制	nian xin zhi	20
-黏性	nian xing	414
+黏性	nian xing	2321
 年兄	nian xiong	4
 年休	nian xiu	26
 年休假	nian xiu jia	94
@@ -202047,7 +202047,7 @@ sort: by_weight
 骑兵连	qi bing lian	19
 骑兵团	qi bing tuan	106
 骑兵营	qi bing ying	5
-岐伯	qi bo	62
+岐伯	qi bo	74
 起搏	qi bo	66
 气勃勃	qi bo bo	1
 起波澜	qi bo lan	25
@@ -219299,7 +219299,7 @@ sort: by_weight
 揉面	rou mian	271
 肉末	rou mo	276
 揉摸	rou mo	3
-肉末茄子	rou mo qie zi	4
+肉末茄子	rou mo qie zi	16
 揉木为耒	rou mu wei lei	2
 揉奶	rou nai	5
 肉奶	rou nai	18
@@ -226178,8 +226178,8 @@ sort: by_weight
 商调	shang diao	19
 上调到	shang diao dao	10
 上吊了	shang diao le	50
-上调至	shang diao zhi	10
 上调了	shang diao le	10
+上调至	shang diao zhi	10
 上吊自杀	shang diao zi sha	158
 商定	shang ding	237
 上冻	shang dong	15
@@ -254370,7 +254370,7 @@ sort: by_weight
 泰尔股份	tai er gu fen	1
 胎儿镜	tai er jing	3
 胎儿窘迫	tai er jiong po	4
-胎儿酒精综合征	tai er jiu jing zong he zheng	2
+胎儿酒精综合征	tai er jiu jing zong he zheng	4
 胎儿期	tai er qi	30
 胎儿水肿	tai er shui zhong	1
 台儿庄	tai er zhuang	30
@@ -257011,7 +257011,7 @@ sort: by_weight
 烫蜡	tang la	22
 螳螂	tang lang	762
 嘡啷	tang lang	2
-螳螂捕蝉	tang lang bu chan	28
+螳螂捕蝉	tang lang bu chan	80
 螳螂捕蝉黄雀在后	tang lang bu chan huang que zai hou	34
 塘朗村	tang lang cun	6
 螳螂子	tang lang zi	1
@@ -303291,7 +303291,7 @@ sort: by_weight
 胸肌	xiong ji	2234
 雄鸡	xiong ji	97
 雄激素	xiong ji su	275
-雄激素不敏感综合征	xiong ji su bu min gan zong he zheng	3
+雄激素不敏感综合征	xiong ji su bu min gan zong he zheng	4
 雄鸡一唱天下白	xiong ji yi chang tian xia bai	3
 雄鸡一声天下白	xiong ji yi sheng tian xia bai	5
 胸甲	xiong jia	183
@@ -324886,7 +324886,7 @@ sort: by_weight
 婴儿车	ying er che	255
 婴儿出生	ying er chu sheng	62
 婴儿床	ying er chuang	187
-婴儿猝死综合征	ying er cu si zong he zheng	6
+婴儿猝死综合征	ying er cu si zong he zheng	7
 婴儿哭声	ying er ku sheng	9
 婴儿奶粉	ying er nai fen	21
 婴儿期	ying er qi	132
@@ -376415,7 +376415,7 @@ sort: by_weight
 档位	dang wei	1200
 回调	hui tiao	800
 多晚	duo wan	800
-男神	nan shen	1000
+男神	nan shen	1769
 鱼竿	yu gan	250
 西郊	xi jiao	200
 调出	tiao chu	200
@@ -376479,7 +376479,7 @@ sort: by_weight
 墓主	mu zhu	22
 炖菜	dun cai	22
 骨相	gu xiang	21
-口角	kou jue	150
+口角	kou jue	194
 梗犬	geng quan	30
 拉垮	la kua	80
 胶黏剂	jiao nian ji	150
@@ -376571,6 +376571,13 @@ sort: by_weight
 落了	la le	200
 降重	jiang zhong	100
 新传	xin zhuan	80
+地被	di bei	15
+还回去	huan hui qu	383
+还回来	huan hui lai	234
+还给我们	huan gei wo men	214
+还回	huan hui	88
+还多了	huan duo le	40
+削了	xiao le	180
 珩磨	hang mo	4
 苯并芘	ben bing pi	45
 乍暖还寒	zha nuan hai han	39
@@ -376683,6 +376690,21 @@ sort: by_weight
 云想衣裳花想容	yun xiang yi shang hua xiang rong	48
 见龙在田	jian long zai tian	20
 褪去	tun qu	100
+铣削	xian xiao	10
+铣刀	xian dao	16
+伽马刀	jia ma dao	32
+伽马校正	jia ma jiao zheng	4
+注塑模具	zhu su mo ju	12
+冲压模具	chong ya mo ju	18
+跖趾关节	zhe zhi guan jie	34
+跖骨骨折	zhe gu gu zhe	6
+跖疣	zhe you	16
+跖痛	zhe tong	10
+给水	gei shui	100
+不可说也	bu ke tuo ye	23
+重言	chong yan	20
+仁者乐山	ren zhe yao shan	18
+智者乐水	zhi zhe yao shui	12
 # 补充「密钥(mi yue)」复合词规范读音
 公共密钥	gong gong mi yue	1
 公开密钥	gong kai mi yue	24
@@ -376698,25 +376720,3 @@ sort: by_weight
 弱密钥	ruo mi yue	2
 数据加密密钥	shu ju jia mi mi yue	6
 主密钥	zhu mi yue	13
-地被	di bei	15
-铣削	xian xiao	10
-铣刀	xian dao	16
-伽马刀	jia ma dao	32
-伽马校正	jia ma jiao zheng	4
-注塑模具	zhu su mo ju	12
-冲压模具	chong ya mo ju	18
-跖趾关节	zhe zhi guan jie	34
-跖骨骨折	zhe gu gu zhe	6
-跖疣	zhe you	16
-跖痛	zhe tong	10
-给水	gei shui	100
-还回去	huan hui qu	383
-还回来	huan hui lai	234
-还给我们	huan gei wo men	214
-还回	huan hui	88
-还多了	huan duo le	40
-削了	xiao le	180
-不可说也	bu ke tuo ye	23
-重言	chong yan	20
-仁者乐山	ren zhe yao shan	18
-智者乐水	zhi zhe yao shui	12

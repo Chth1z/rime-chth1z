@@ -826,6 +826,7 @@ use_preset_vocabulary: false
 医护辅助设备	yi hu fu zhu she bei	0
 医疗保健服务	yi liao bao jian fu wu	19
 医疗器具	yi liao qi ju	7
+医疗器械代理	yi liao qi xie dai li	0
 医疗器械加工	yi liao qi xie jia gong	0
 医疗器械制造设备	yi liao qi xie zhi zao she bei	0
 医用材料	yi yong cai liao	22
@@ -866,6 +867,7 @@ use_preset_vocabulary: false
 建筑及模型设计	jian zhu ji mo xing she ji	0
 建筑展	jian zhu zhan	10
 教育培训加盟	jiao yu pei xun jia meng	3
+进出口代理	jin chu kou dai li	1
 会计服务	kuai ji fu wu	0
 美容健身加盟	mei rong jian shen jia meng	0
 农业展	nong ye zhan	2
@@ -1578,6 +1580,8 @@ use_preset_vocabulary: false
 电动车电机	dian dong che dian ji	8
 电动车控制器	dian dong che kong zhi qi	5
 堆高车	dui gao che	0
+二手船舶	er shou chuan bo	0
+二手摩托车	er shou mo tuo che	6
 非机动车配件	fei ji dong che pei jian	0
 飞机及配件	fei ji ji pei jian	0
 粉粒物料运输车	fen li wu liao yun shu che	0
@@ -2005,6 +2009,7 @@ use_preset_vocabulary: false
 刻字机	ke zi ji	0
 企业管理软件	qi ye guan li ruan jian	36
 热转印机	re zhuan yin ji	0
+软件代理	ruan jian dai li	0
 视保屏	shi bao ping	0
 视讯会议系统	shi xun hui yi xi tong	0
 数码录音笔	shu ma lu yin bi	2
@@ -2245,6 +2250,8 @@ use_preset_vocabulary: false
 电子元件成型机	dian zi yuan jian cheng xing ji	0
 电阻焊机	dian zu han ji	0
 端子机	duan zi ji	0
+二手锅炉	er shou guo lu	0
+二手机床	er shou ji chuang	0
 阀门配件	fa men pei jian	2
 纺织配件	fang zhi pei jian	0
 非织造布机械	fei zhi zao bu ji xie	0
@@ -2316,11 +2323,4 @@ use_preset_vocabulary: false
 洗瓶机	xi ping ji	2
 起锚机	qi mao ji	0
 绞柱	jiao zhu	0
-进出口代理	jin chu kou dai li	10
-软件代理	ruan jian dai li	10
-医疗器械代理	yi liao qi xie dai li	10
-二手摩托车	er shou mo tuo che	10
-二手船舶	er shou chuan bo	10
-二手机床	er shou ji chuang	10
-二手锅炉	er shou guo lu	10
 合成胶黏剂	he cheng jiao nian ji	2

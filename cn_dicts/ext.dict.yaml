@@ -198553,7 +198553,7 @@ sort: by_weight
 朱千雪	zhu qian xue	4
 主桥墩	zhu qiao dun	2
 竹蜻蜓	zhu qing ting	89
-朱庆余	zhu qing yu	3
+朱庆余	zhu qing yu	12
 主权在民	zhu quan zai min	12
 朱雀街	zhu que jie	2
 朱雀七宿	zhu que qi xiu	8
@@ -198671,7 +198671,7 @@ sort: by_weight
 祝她生日快乐	zhu ta sheng ri kuai le	11
 猪太郎	zhu tai lang	2
 筑坛拜将	zhu tan bai jiang	3
-竹炭粉	zhu tan fen	2
+竹炭粉	zhu tan fen	7
 主体地位	zhu ti di wei	137
 猪蹄儿	zhu ti er	6
 主体际性	zhu ti ji xing	1
@@ -234931,6 +234931,7 @@ sort: by_weight
 芬迪	fen di	50
 宇舶	yu bo	40
 异尖线虫	yi jian xian chong	40
+寓军于民	yu jun yu min	20
 流鼻血	liu bi xie	250
 周柏豪	zhou bai hao	12
 甲壳虫	jia ke chong	200
@@ -234944,6 +234945,9 @@ sort: by_weight
 血淋淋	xue lin lin	300
 风化壳	feng hua qiao	8
 甲壳素	jia ke su	7
+全须全尾	quan xu quan wei	40
+伽马暴	jia ma bao	16
+给水排水	gei shui pai shui	60
 # 补充「密钥(mi yue)」复合词规范读音
 安全密钥	an quan mi yue	7
 对称密钥	dui chen mi yue	74
@@ -234962,7 +234966,3 @@ sort: by_weight
 通行密钥	tong xing mi yue	2
 许可证密钥	xu ke zheng mi yue	1
 找密钥	zhao mi yue	2
-全须全尾	quan xu quan wei	40
-伽马暴	jia ma bao	16
-给水排水	gei shui pai shui	60
-寓军于民	yu jun yu min	20

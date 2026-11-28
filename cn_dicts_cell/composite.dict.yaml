@@ -15762,7 +15762,6 @@ sort: by_weight
 七孔式	qi kong shi	1
 七孔格栅	qi kong ge zha	5
 七孔梅花管	qi kong mei hua guan	0
-七孔流血	qi kong liu xie	8
 七孔藕	qi kong ou	0
 七孔进气格栅	qi kong jin qi ge zha	2
 七字真言	qi zi zhen yan	5
@@ -595812,8 +595811,6 @@ sort: by_weight
 一图流	yi tu liu	43
 千羽鹤	qian yu he	41
 汉字学	han zi xue	40
-轻薄本	qing bao ben	300
-攻壳机动队	gong qiao ji dong dui	120
 吐血整理	tu xue zheng li	121
 吐血推荐	tu xue tui jian	87
 要吐血	yao tu xue	47
@@ -595827,3 +595824,5 @@ sort: by_weight
 大口吐血	da kou tu xue	4
 打到吐血	da dao tu xue	3
 吐血不止	tu xue bu zhi	2
+轻薄本	qing bao ben	300
+攻壳机动队	gong qiao ji dong dui	120
